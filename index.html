@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile | CV AKA BAROKAH</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+        :root {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Efek Hover Halus pada Card */
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Animasi Gradient Text */
+        .gradient-text {
+            background: linear-gradient(90deg, #eb1809, #0c09ce);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Styling Custom Navbar */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #2563eb;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Section Ornament */
+        .blob-ornament {
+            position: absolute;
+            filter: blur(40px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-lg shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-blue-600 tracking-tighter">CV AKA<span class="text-gray-900">BAROKAH</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link font-semibold hover:text-blue-600 transition">Beranda</a>
+                    <a href="#about" class="nav-link font-semibold hover:text-blue-600 transition">Tentang</a>
+                    <a href="#services" class="nav-link font-semibold hover:text-blue-600 transition">Layanan</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-blue-700 transition shadow-md hover:shadow-blue-200">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-white">
+        <div class="blob-ornament top-0 right-0 w-72 h-72 bg-blue-200 rounded-full"></div>
+        <div class="blob-ornament bottom-0 left-0 w-96 h-96 bg-indigo-100 rounded-full"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 mb-6 leading-tight">
+                SOLUSI PENYEDIA <br><span class="gradient-text">BARANG & JASA</span>
+            </h1>
+            <p class="text-lg text-gray-500 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Menyediakan kebutuhan teknologi dan layanan profesional terintegrasi untuk mendukung efisiensi operasional bisnis dan instansi Anda.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="px-10 py-4 bg-blue-600 text-white rounded-xl font-bold shadow-lg hover:bg-blue-700 transition transform hover:scale-105">Mulai Sekarang</a>
+                <a href="#about" class="px-10 py-4 border border-gray-200 rounded-xl font-bold hover:bg-gray-50 transition">Pelajari Profil</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <img src="cv.jpg" width="150%" height="100%" alt="Tentang Kami" class="relative rounded-2xl shadow-xl border border-gray-100">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-6 text-gray-900">Alat digital printing <br><span class="text-blue-600">terpercaya di Sambas.</span></h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+                        Berlokasi di Kabupaten Sambas, kami berdedikasi menjadi mitra pengadaan yang transparan melalui platform digital seperti SIPLah dan Tokopedia.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="p-6 bg-blue-50 rounded-2xl border border-blue-100">
+                            <h3 class="font-extrabold text-3xl text-blue-600"> isi </h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Proyek Selesai</p>
+                        </div>
+                        <div class="p-6 bg-indigo-50 rounded-2xl border border-indigo-100">
+                            <h3 class="font-extrabold text-3xl text-indigo-600">isi</h3>
+                            <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Tahun Berdiri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold mb-16 text-gray-900 uppercase tracking-tight">Layanan Unggulan</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                
+                <div class="service-card bg-white p-10 rounded-3xl border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mb-8 mx-auto">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">mesin pencetak </h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">kami menyediakan beberapa mesin pencetak & printer dengan kualitas terbaik agar pelanggan merasa puas dengan hail kinerja kami.</p>
+                    <a href="layanan.html" class="text-blue-600 font-bold hover:underline">Selengkapnya &rarr;</a>
+                </div>
+
+                <div class="service-card bg-white p-10 rounded-3xl border border-gray-100">
+                    <div class="w-16 h-16 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mb-8 mx-auto">
+                        <i class="fas fa-laptop-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">transportasi penghantar barang</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">kami juga menyediakan 2 mobil untuk menghantarkan barang pesanan anda ke alamat anda</p>
+                    <a href="digital.html" class="text-indigo-600 font-bold hover:underline">Selengkapnya &rarr;</a>
+                </div>
+
+                <div class="service-card bg-white p-10 rounded-3xl border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center mb-8 mx-auto">
+                        <i class="fas fa-bullhorn text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">jenis pemesanan</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">.</p>
+                    <a href="pemasaran.html" class="px-6 py-2 bg-purple-50 text-purple-600 rounded-full text-xs font-extrabold hover:bg-purple-600 hover:text-white transition">Selengkapnya</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-[3rem] p-12 md:p-20 text-white text-center relative overflow-hidden shadow-2xl">
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-6 italic">AYO BERLANGGANAN </h2>
+                    <p class="mb-10 text-blue-100 text-lg">Hubungi admin kami untuk pemesanan.</p>
+                    <a href="https://wa.me/085245109847" class="inline-flex items-center bg-white text-blue-600 px-10 py-4 rounded-full font-bold hover:bg-gray-100 transition transform hover:-translate-y-1 shadow-lg">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat WhatsApp
+                    </a>
+                </div>
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-white/10 rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center border-b border-gray-800 pb-12 mb-12">
+                <div class="text-center md:text-left">
+                    <span class="text-2xl font-bold text-white">CV AKA BAROKAH</span>
+                    <p class="mt-2 text-sm">alat digital printing terpercaya di Sambas.</p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-6">
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <p class="text-center text-xs tracking-widest">&copy; 2026 CV AKA BAROKAH. SELURUH HAK CIPTA DILINDUNGI.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
